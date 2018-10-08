@@ -1,5 +1,5 @@
 Schema for this project:
-## Users
+## `Users`
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |
@@ -12,7 +12,7 @@ Schema for this project:
 |created_at| datetime | not null |
 |updated_at| datetime | not null| 
 
-## Business
+## `Business`
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |
@@ -35,7 +35,7 @@ Schema for this project:
 |created_at| datetime | not null |
 |updated_at| datetime | not null| 
 
-## Reviews
+## `Reviews`
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |

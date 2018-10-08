@@ -39,16 +39,16 @@ Schema for this project:
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |
-| id | integer  | not null, primary key |
-| rating | string  | not null, indexed |
-| body | text | not null|
-| author_id| integer | foreign key, not null, indexed|
-| business_id| integer | foreign key, not null|
-| useful| integer | |
-| funny| integer | |
-| cool| integer | |
-|created_at| datetime | not null |
-|updated_at| datetime | not null| 
+| `id` | integer  | not null, primary key |
+| `rating` | string  | not null, indexed |
+| `body` | text | not null|
+| `author_id`| integer | foreign key, not null, indexed|
+| `business_id`| integer | foreign key, not null|
+| `useful`| integer | |
+| `funny`| integer | |
+| `cool`| integer | |
+|`created_at`| datetime | not null |
+|`updated_at`| datetime | not null| 
 
 
 - author_id references users

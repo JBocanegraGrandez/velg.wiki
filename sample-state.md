@@ -24,7 +24,7 @@
         id: 11,
         username: "reviewer1992",
         email: 'his@email.com',
-        authoredReviews: [1,4],
+        authored_reviews: [1,4],
         location: "San Francisco",
         bookmarks: [224,35,48]
       },
@@ -32,7 +32,7 @@
         id: 25,
         username: "reviewer1998",
         email: 'her@email.com',
-        authoredReviews: [1,5],
+        authored_reviews: [1,5],
         location: "San Francisco",
         bookmarks: [10,20,48]
       }

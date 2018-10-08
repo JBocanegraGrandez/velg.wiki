@@ -2,6 +2,6 @@ Schema for this project:
 
 
 | column name | data type | details |
-| ------------- | ------------- | ------------- |
+| :---         |     :---:      | :--- |
 | id | integer  | not null, primary key |
 | username  | string  | not null, indexed |

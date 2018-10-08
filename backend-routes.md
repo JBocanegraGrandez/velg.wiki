@@ -1,19 +1,22 @@
-```
-#HTML
-- GET / StaticPagesController#root
 
+#HTML
+```
+- GET / StaticPagesController#root
+```
 #API Endpoints
 
 ##users
+```
 - Get /api/users -returns user information (authored or interactions)
 - POST /api/users -sing up
-
+```
 ##session
-
+```
 -POST /api/session -log in
 -DELETE /api/session -log out
-
+```
 ##Reviews
+```
 GET /api/reviews -returns relevant reviews
 GET /api/reviews/:id - returns review
 POST /api/reviews - creates a review

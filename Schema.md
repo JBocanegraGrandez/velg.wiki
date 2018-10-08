@@ -42,8 +42,8 @@ Schema for this project:
 | id | integer  | not null, primary key |
 | rating | string  | not null, indexed |
 | body | text | not null|
-| user_id| integer | not null, indexed|
-| restaurant_id| integer | not null|
+| user_id| integer | foreign key, not null, indexed|
+| restaurant_id| integer | foreign key, not null|
 | useful| integer | |
 | funny| integer | |
 | cool| integer | |

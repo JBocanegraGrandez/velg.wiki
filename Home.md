@@ -8,4 +8,4 @@ Welcome to the velg wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend Routes](frontend-routes)
-+ [Wireframes](wireframes)
++ [Backend Routes](backend-routes)

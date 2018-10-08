@@ -7,5 +7,5 @@ Welcome to the velg wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Frontend Routes](frontend-routes)
 + [Wireframes](wireframes)

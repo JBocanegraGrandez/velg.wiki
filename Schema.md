@@ -12,7 +12,7 @@ Schema for this project:
 |created_at| datetime | not null |
 |updated_at| datetime | not null| 
 
-## Restaurants
+## Business
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |
@@ -42,10 +42,14 @@ Schema for this project:
 | id | integer  | not null, primary key |
 | rating | string  | not null, indexed |
 | body | text | not null|
-| user_id| integer | foreign key, not null, indexed|
-| restaurant_id| integer | foreign key, not null|
+| author_id| integer | foreign key, not null, indexed|
+| business_id| integer | foreign key, not null|
 | useful| integer | |
 | funny| integer | |
 | cool| integer | |
 |created_at| datetime | not null |
 |updated_at| datetime | not null| 
+
+
+- author_id references users
+- business_id references business

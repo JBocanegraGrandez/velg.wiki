@@ -23,3 +23,9 @@ POST /api/reviews - creates a review
 PATCH /api/reviews/:id - edit a review
 DELETE /api/reviews/:id - removes a review
 ```
+
+##Business
+```
+GET /api/business -returns relevant business
+GET /api/business/:id - returns specific business
+```

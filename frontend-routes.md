@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between `NavBar` an
   - `SessionForm`
 - `/search?`
   - `BusinessIndex`
-    -`BusinessIndexItem`
+    - `BusinessIndexItem`
 - `/users/:user_id`
     - `ProfileComponent`
     - `ReviewsIndex`

@@ -1,24 +1,22 @@
 ## Components
-```
-- Root
-   -app
-     -NavBar
-     -(component to render by routes)
-     -Footer
-```
-Routes and components:
+- `Root`
+   - `app`
+     - `NavBar`
+     - (component to render by routes)
+     - `Footer` 
 
-``` 
-- /
-  -header
--/login
-  -SessionForm
--/signup
-  -SessionForm
--/search?
-  -RestaurantIndex
-    -RestaurantIndexItem
--/users/:user_id
+The following routes, defined in App, will render components between `NavBar` and `Footer`
+
+
+- `/`
+  - `head`
+- `/login`
+  - `SessionForm`
+- `/signup`
+  - `SessionForm`
+- `/search?`
+  - `BusinessIndex`
+- /users/:user_id
     -ProfileComponent
     -ReviewsIndex
       -ReviewsIndexItem
@@ -28,4 +26,3 @@ Routes and components:
     -ReviewShow
 -/reviews/:reviewId/edit
     -ReviewForm
-```

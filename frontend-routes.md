@@ -20,7 +20,7 @@ The following routes, defined in App, will render components between `NavBar` an
 - `/users/:user_id`
     - `ProfileComponent`
     - `ReviewsIndex`
-      -ReviewsIndexItem
+       - `ReviewsIndexItem`
 - `reviews/new`
     - `ReviewForm`
 - `/reviews/review.id`

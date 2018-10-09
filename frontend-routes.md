@@ -17,13 +17,13 @@ The following routes, defined in App, will render components between `NavBar` an
 - `/search?`
   - `BusinessIndex`
     - `BusinessIndexItem`
-- `/users/:user_id`
+- `/users/:userId`
     - `ProfileComponent`
     - `ReviewsIndex`
        - `ReviewsIndexItem`
 - `reviews/new`
     - `ReviewForm`
-- `/reviews/review.id`
+- `/reviews/reviewId`
     - `ReviewShow`
 - `/reviews/:reviewId/edit`
     - `ReviewForm`

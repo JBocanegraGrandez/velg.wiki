@@ -9,7 +9,7 @@ The following routes, defined in App, will render components between `NavBar` an
 
 
 - `/`
-  - `head`
+  - `home`
 - `/login`
   - `SessionForm`
 - `/signup`

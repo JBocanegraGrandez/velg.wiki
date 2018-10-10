@@ -4,10 +4,10 @@ Schema for this project:
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |
 | `id` | integer  | not null, primary key |
-| `username`  | string  | not null, indexed |
+| `username`  | string  | not null, indexed, unique |
 | `email` | string | not null, indexed, unique|
 | `password_digest`| string | not null|
-| `location`| string | not null|
+| `location`| string | |
 |`session_token` | string | not null, indexed, unique|
 |`created_at`| datetime | not null |
 |`updated_at`| datetime | not null| 
@@ -19,28 +19,40 @@ Schema for this project:
 | `id` | integer  | not null, primary key |
 | `restaurant_name` | string  | not null, indexed |
 | `address` | string | not null |
+| `neighborhood`| string | |
 | `city`| string | not null|
 | `state`| string | not null|
 |`zipcode` | string | not null|
-|`delivery` | boolean | not null|
-|`takeout` | boolean | not null|
-|`outdoor_seating` | boolean | not null|
-|`gender_neutral_restrooms` | boolean | not null|
-| `dogs_allowed` | boolean | not null|
-|`full_bar` | boolean | not null|
-|`breakfast` | boolean | not null|
-|`lunch` | boolean | not null|
-|`dinner` | boolean | not null|
-|`brunch` | boolean | not null|
+|`delivery` | boolean ||
+|`takeout` | boolean | |
+|`outdoor_seating` | boolean ||
+|`gender_neutral_restrooms` | boolean | |
+| `dogs_allowed` | boolean | |
+|`full_bar` | boolean | |
+|`breakfast` | boolean | |
+|`lunch` | boolean | |
+|`dinner` | boolean | |
+|`brunch` | boolean | |
 |`created_at`| datetime | not null |
 |`updated_at`| datetime | not null| 
+
+## `Pictures`
+
+| **column name** | **data type** | **details** |
+| :---         |     :---:      | :--- |
+| `id` | integer  | not null, primary key |
+| `caption` | string  |  |
+| `author_id`| integer | foreign key, indexed|
+| `business_id`| integer | foreign key|
+|`created_at`| datetime | not null |
+|`updated_at`| datetime | not null| 
+
 
 ## `Reviews`
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |
 | `id` | integer  | not null, primary key |
-| `rating` | string  | not null, indexed |
 | `body` | text | not null|
 | `author_id`| integer | foreign key, not null, indexed|
 | `business_id`| integer | foreign key, not null|

@@ -46,6 +46,13 @@
         city: "Oakland",
         state: "CA",
         zipCode: 94606
+      },
+    pictures: {
+      15: {
+        id: 15,
+        caption: "hot-pho",
+        authorId: 5,
+        businessId: 5,
       }
     }
   },

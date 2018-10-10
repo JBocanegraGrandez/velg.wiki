@@ -17,6 +17,8 @@
 
 ### **`Reviews`**
 
+
+- `POST /api/reviews/` - create a review
 - `PATCH /api/reviews/:id` - edit a review
 - `DELETE /api/reviews/:id` - removes a review
 

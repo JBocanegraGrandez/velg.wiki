@@ -12,7 +12,7 @@ Schema for this project:
 |`created_at`| datetime | not null |
 |`updated_at`| datetime | not null| 
 
-## `Business`
+## `Businesses`
 
 | **column name** | **data type** | **details** |
 | :---         |     :---:      | :--- |

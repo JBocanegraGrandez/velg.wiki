@@ -47,6 +47,11 @@ Schema for this project:
 |`created_at`| datetime | not null |
 |`updated_at`| datetime | not null| 
 
+-The following are can be null since, some pictures will be used just on the user side or just on the business side:
+   - author_id references users
+   - business_id references business 
+
+
 
 ## `Reviews`
 

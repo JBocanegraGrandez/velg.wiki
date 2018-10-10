@@ -20,7 +20,7 @@
 
 - `PATCH /api/reviews/:id` - edit a review
 - `DELETE /api/reviews/:id` - removes a review
-- Create a review is nested under business
+- Creating a review is nested under business
 
 ### **`Business`**
 

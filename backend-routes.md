@@ -7,8 +7,8 @@
 
 ### **`users`**
 
-- `Get /api/users` -returns user information (authored or interactions)
-- `POST /api/users` -sing up
+- `Get /api/users/:Id` -returns user information 
+- `POST /api/users` -sign up
 
 ### **`session`**
 
@@ -17,13 +17,11 @@
 
 ### **`Reviews`**
 
-- `GET /api/reviews` -returns relevant reviews
-- `GET /api/reviews/:id` - returns review
-- `POST /api/reviews` - creates a review
 - `PATCH /api/reviews/:id` - edit a review
 - `DELETE /api/reviews/:id` - removes a review
 
 ### **`Business`**
 
-- `GET /api/business` -returns relevant business
+- `GET /api/business` -returns relevant business (filtered search)
 - `GET /api/business/:id` - returns specific business
+- `POST /api/business/:id/reviews` - creates a review

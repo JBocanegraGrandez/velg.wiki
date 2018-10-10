@@ -60,7 +60,7 @@ Schema for this project:
 | `id` | integer  | not null, primary key |
 | `body` | text | not null|
 | `author_id`| integer | foreign key, not null, indexed|
-| `business_id`| integer | foreign key, not null|
+| `business_id`| integer | foreign key, not null, indexed|
 | `useful`| integer | |
 | `funny`| integer | |
 | `cool`| integer | |

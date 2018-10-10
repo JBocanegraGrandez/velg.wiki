@@ -36,6 +36,17 @@
         location: "San Francisco",
         bookmarks: [10,20,48]
       }
+    },
+    business: {
+      15: {
+        id: 15,
+        restaurantName: "Pho-King",
+        address: '638 International Blvd',
+        neighborhood: 'Rockridge',
+        city: "Oakland",
+        state: "CA",
+        zipCode: 94606
+      }
     }
   },
   ui: {

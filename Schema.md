@@ -18,7 +18,7 @@ Schema for this project:
 | :---         |     :---:      | :--- |
 | `id` | integer  | not null, primary key |
 | `restaurant_name` | string  | not null, indexed |
-| `address` | string | not null |
+| `street` | string | not null |
 | `neighborhood`| string | |
 | `city`| string | not null|
 | `state`| string | not null|

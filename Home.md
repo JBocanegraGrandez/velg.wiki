@@ -2,7 +2,7 @@ Welcome to the velg wiki!
 
 #Velg Proposal:
 
-[Velg Heroku]()
+[Velg Heroku](https://velg.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)

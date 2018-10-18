@@ -27,3 +27,4 @@
 - `GET /api/business` -returns relevant business (filtered search)
 - `GET /api/business/:id` - returns specific business
 - `POST /api/business/:id/reviews` - creates a review
+- `GET /api/business/:id/reviews` - return relevant reviews that matches current business
